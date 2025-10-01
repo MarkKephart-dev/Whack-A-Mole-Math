@@ -1,0 +1,41 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<div class="container" style="text-align:center; margin-top:30px;">
+    <h1>Whack-a-Mole Math Game</h1>
+    <button id="startBtn" class="btn btn-primary">Start Game</button>
+    <h3>Time Left: <span id="timer">60</span></h3>
+    <h3>Score: <span id="score">0</span></h3>
+
+    <div class="grid d-grid gap-3 mt-4" style="grid-template-columns: repeat(3, 1fr)">
+        <div class="mole" id="slot1"><div class="problem"></div></div>
+        <div class="mole" id="slot2"><div class="problem"></div></div>
+        <div class="mole" id="slot3"><div class="problem"></div></div>
+        <div class="mole" id="slot4"><div class="problem"></div></div>
+        <div class="mole" id="slot5"><div class="problem"></div></div>
+        <div class="mole" id="slot6"><div class="problem"></div></div>
+    </div>
+</div>
+
+<style>
+    .mole {
+        border: 2px solid #555;
+        border-radius: 10px;
+        min-height: 80px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        cursor: pointer;
+    }
+
+    .problem {
+        width: 100%;
+        text-align: center;
+    }
+</style>
+
+<script src="~/js/game.js"></script>

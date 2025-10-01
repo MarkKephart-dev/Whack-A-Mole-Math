@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../build/Whack-A-Mole-Math.props" />
+</Project>
